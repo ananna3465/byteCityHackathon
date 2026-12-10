@@ -63,7 +63,3 @@ Open /health at the public address. In your local project terminal run these com
 py replay.py https://YOUR-SPACE.hf.space
 py check_compiler.py https://YOUR-SPACE.hf.space
 ```
-
-Submit the public base address, the GitHub repository and your explanation video through the organisers' form. The submission deadline is 10 PM Bangladesh time on 10 December 2026. Keep the Space running through 10 PM on 12 December. Avoid restarting it during evaluation because each simulated night is kept in memory. The free host can sleep after prolonged inactivity.
-
-With overlapping matched rules, this implementation uses DECLINE before HOLD before APPROVE and collects distinct non-NONE reasons in evaluation order. This is an implementation assumption where the supplied examples leave ties unclear.
