@@ -78,7 +78,12 @@ COMMON = {
     "merchant's country":"event.merchant.country", "customer's segment":"event.customer.segment",
     "customer's age band":"event.customer.age_band", "transfer rail":"event.rail",
     "card entry mode":"event.entry_mode", "biller category":"event.biller_category",
-    "customer's usual city":"event.customer.home_geo", "last reset method":"f.last_reset_method"
+    "customer's usual city":"event.customer.home_geo", "last reset method":"f.last_reset_method",
+    "customer's last password reset method":"f.last_reset_method",
+    "customer's latest password reset method":"f.last_reset_method",
+    "customer's most recent password reset method":"f.last_reset_method",
+    "method of the customer's latest password reset":"f.last_reset_method",
+    "method of the customer's most recent password reset":"f.last_reset_method"
 }
 COMMON.update(ALIASES)
 ENUM_VALUES = set("NPSB BEFTN RTGS INTERNAL STUDENT SALARIED BUSINESS ELDERLY EXPAT_FAMILY GENERAL ONLINE POS FRAUD LEGIT".split())

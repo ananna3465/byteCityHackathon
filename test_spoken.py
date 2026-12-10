@@ -48,6 +48,15 @@ class SpokenRules(unittest.TestCase):
         self.assertFalse(matches(rule["when"],{}))
         self.assertFalse(matches(local_condition('whether the payee is new equals the number 1',{}),{"counterparty.is_new":True}))
 
+    def test_last_password_reset_method_aliases(self):
+        for phrase in [
+            "the customer's last password reset method",
+            "the customer's latest password reset method",
+            "the customer's most recent password reset method",
+        ]:
+            rule = local_rule(f'If {phrase} is "CALL_CENTER", then hold it as mule activity, and keep checking the rest.')
+            self.assertEqual(rule["when"], {"fact":"f.last_reset_method","op":"eq","value":"CALL_CENTER"})
+
     def test_disabled_rules_and_facts(self):
         texts = ["the amount is more than 3","the available balance is less than 50","the risk score is missing or null"]
         rows = [dict(id=str(i),priority=2-i,enabled=i!=1,text=f"If {t}, then hold it as mule activity and keep checking the rest.") for i,t in enumerate(texts)]
